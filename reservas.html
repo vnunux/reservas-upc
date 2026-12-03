@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mis reservas - UPC</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-dark menu-upc">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">MI UPC</a>
+
+            <div class="d-flex flex-wrap gap-3">
+                <a href="index.html">Inicio</a>
+                <a href="reservar.html">Reservar</a>
+                <a href="reservas.html" aria-current="page">Mis reservas</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mt-4 mb-5">
+
+        <h1>Mis reservas</h1>
+
+        <div class="table-responsive">
+            <table class="table table-striped table-bordered table-hover">
+
+                <thead class="table-dark">
+                    <tr>
+                        <th>Cubículo</th>
+                        <th>Campus</th>
+                        <th>Horario</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>205</td>
+                        <td>San Miguel</td>
+                        <td>19:00 - 20:00</td>
+                        <td>
+                            <span class="badge bg-success">Confirmada</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>310</td>
+                        <td>San Isidro</td>
+                        <td>20:00 - 21:00</td>
+                        <td>
+                            <span class="badge bg-warning text-dark">Pendiente</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>115</td>
+                        <td>San Miguel</td>
+                        <td>18:00 - 19:00</td>
+                        <td>
+                            <span class="badge bg-danger">Cancelada</span>
+                        </td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </div>
+
+        <a href="reservar.html" class="btn btn-upc">
+            Nueva reserva
+        </a>
+
+    </main>
+
+    <footer>
+        UPC | Diseño y Tecnologías UX
+    </footer>
+
+</body>
+</html>
